@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap');
+
+:root {
+    --bg-dark: #05050a;
+    --neon-purple: #bc13fe;
+    --neon-text-shadow: 0 0 7px #fff, 0 0 10px #fff, 0 0 21px var(--neon-purple), 0 0 42px var(--neon-purple);
+    --white: #ffffff;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--white);
+    font-family: 'Roboto', sans-serif;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, .navbar-brand {
+    font-family: 'Orbitron', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+
+.neon-title {
+    color: var(--white);
+    text-shadow: var(--neon-text-shadow);
+}
+
+
+.navbar {
+    background-color: rgba(5, 5, 10, 0.95) !important;
+    border-bottom: 2px solid var(--neon-purple);
+    backdrop-filter: blur(10px);
+}
+
+.nav-link {
+    color: var(--white) !important;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--neon-purple) !important;
+    text-shadow: 0 0 5px var(--neon-purple);
+}
+
+
+.custom-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--neon-purple);
+    border-radius: 15px;
+    transition: 0.4s;
+    overflow: hidden;
+    height: 100%;
+}
+
+.custom-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 20px rgba(188, 19, 254, 0.4);
+}
+
+
+.btn-neon {
+    border: 2px solid var(--neon-purple);
+    color: var(--white);
+    background: transparent;
+    box-shadow: 0 0 10px var(--neon-purple);
+    transition: 0.3s;
+}
+
+.btn-neon:hover {
+    background: var(--neon-purple);
+    color: white;
+    box-shadow: 0 0 20px var(--neon-purple), 0 0 40px var(--neon-purple);
+}
+
+
+.img-service {
+    width: 100%;
+    max-height: 450px;
+    object-fit: contain;
+    background: #000;
+    border-radius: 10px;
+    border: 1px solid var(--neon-purple);
+}
+
+
+.footer {
+    border-top: 1px solid var(--neon-purple);
+    padding: 20px 0;
+    margin-top: 50px;
+    background-color: #030306;
+}
